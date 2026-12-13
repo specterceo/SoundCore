@@ -2,8 +2,16 @@
 
 Windows x64 · 13 декабря 2026 года
 
-**[Скачать веб-установщик](https://github.com/specterceo/SoundCore/releases/latest/download/SoundCore-WebSetup.exe)**  
-[Скачать полный установщик 1.0.0](https://github.com/specterceo/SoundCore/releases/download/v1.0.0/SoundCore-Setup-1.0.0.exe)
+**[Скачать полный установщик 1.0.0](https://github.com/specterceo/SoundCore/releases/download/v1.0.0/SoundCore-Setup-1.0.0.exe)**
+
+### Результаты VirusTotal на 13 декабря 2026 года
+
+- [Полный установщик 1.0.0 — 0 из 64](https://www.virustotal.com/gui/file/b3edeaa0a42395bcc5ca7ae2b0814b65e9cfc889d4b7fc2c7149b2524343d42c).
+- [Веб-установщик — 3 из 66](https://www.virustotal.com/gui/file/56e0147dcc0f7f08a3dd210bf4438f481770521020db1842456f535116fde2ee). Сработали CrowdStrike Falcon, SecureAge и SentinelOne (Static ML). Причина не подтверждена. До выяснения рекомендуем полный установщик.
+
+Результаты могут измениться. Отсутствие срабатываний не гарантирует безопасность. Не отключайте защиту компьютера.
+
+### Что входит в версию
 
 - «Моя волна», синхронные тексты, Ambient, эквалайзер, локальная статистика и Discord.
 - Проверка обновлений при запуске, затем каждые шесть часов и вручную через настройки.
@@ -17,6 +25,6 @@ EXE не подписаны сертификатом Windows. Издатель �
 
 [Контрольные суммы SHA-256](https://github.com/specterceo/SoundCore/releases/download/v1.0.0/SHA256SUMS.txt) · [Данные и конфиденциальность](https://github.com/specterceo/SoundCore/blob/main/PRIVACY.md)
 
-Начинающим достаточно одного файла SoundCore-WebSetup.exe. Файл stable.txt предназначен для программы обновления. Автоматические архивы Source code содержат документацию публичного репозитория.
+Для обычной установки достаточно SoundCore-Setup-1.0.0.exe. Встроенное предложение обновлений открывает веб-установщик, его можно отложить. Файл stable.txt предназначен для программы обновления. Автоматические архивы Source code содержат документацию публичного репозитория.
 
 Для участников раннего тестирования с версией 1.3.x это новая нумерация публичного канала. Сохраните резервную копию настроек перед переходом. Не публикуйте её.
