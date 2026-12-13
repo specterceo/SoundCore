@@ -3,13 +3,19 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/specterceo/SoundCore/releases/download/v1.0.0/SoundCore-Setup-1.0.0.exe"><img src="media/download.png" width="252" alt="Скачать полный установщик SoundCore для Windows"></a>
+  <a href="https://github.com/specterceo/SoundCore/releases/download/v1.0.1/SoundCore-Setup-1.0.1.exe"><img src="media/download.png" width="252" alt="Скачать полный установщик SoundCore для Windows"></a>
   &nbsp;
   <a href="https://t.me/sound0core"><img src="media/telegram.png" width="196" alt="Официальный Telegram-канал SoundCore"></a>
 </p>
 
 <p align="center">
-  <strong>SoundCore 1.0.0</strong> &nbsp;·&nbsp; Windows 10 / 11 x64 &nbsp;·&nbsp; 101 МБ &nbsp;·&nbsp; <a href="https://github.com/specterceo/SoundCore/releases/download/v1.0.0/SHA256SUMS.txt">SHA-256</a>
+  <strong>SoundCore 1.0.1</strong> &nbsp;·&nbsp; Windows 10 / 11 x64 &nbsp;·&nbsp; 101 МБ &nbsp;·&nbsp; <a href="https://github.com/specterceo/SoundCore/releases/download/v1.0.1/SHA256SUMS.txt">SHA-256</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/specterceo/SoundCore/releases"><img src="https://img.shields.io/github/downloads/specterceo/SoundCore/total?style=flat-square&label=%D0%92%D1%81%D0%B5%D0%B3%D0%BE%20%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BE%D0%BA&color=FF5500&labelColor=18181B" alt="Всего загрузок SoundCore"></a>
+  &nbsp;
+  <a href="https://github.com/specterceo/SoundCore/releases/latest"><img src="https://img.shields.io/github/downloads/specterceo/SoundCore/latest/total?style=flat-square&label=%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F%20%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=27272A&labelColor=18181B" alt="Загрузок последней версии"></a>
 </p>
 
 <p align="center">
@@ -40,14 +46,14 @@
 
 ## Установка
 
-1. Скачай [SoundCore-Setup-1.0.0.exe](https://github.com/specterceo/SoundCore/releases/download/v1.0.0/SoundCore-Setup-1.0.0.exe) и сверь контрольную сумму.
+1. Скачай [SoundCore-Setup-1.0.1.exe](https://github.com/specterceo/SoundCore/releases/download/v1.0.1/SoundCore-Setup-1.0.1.exe) и сверь контрольную сумму.
 2. Запусти мастер установки. Если SoundCloud доступен в твоей сети, при первом запуске выбери прямое подключение.
 3. Открой «Мою волну» или вставь ссылку на трек в строку поиска.
 
-| Файл | VirusTotal · 13 декабря 2026 |
+| Файл | Проверка / VirusTotal |
 | --- | --- |
-| **Полный установщик** · SoundCore-Setup-1.0.0.exe | [0 из 64](https://www.virustotal.com/gui/file/b3edeaa0a42395bcc5ca7ae2b0814b65e9cfc889d4b7fc2c7149b2524343d42c) |
-| Веб-установщик · SoundCore-WebSetup.exe | [3 из 66](https://www.virustotal.com/gui/file/56e0147dcc0f7f08a3dd210bf4438f481770521020db1842456f535116fde2ee) |
+| **Полный установщик** · SoundCore-Setup-1.0.1.exe | Отчёт VirusTotal пока не загружался · [SHA-256](https://github.com/specterceo/SoundCore/releases/download/v1.0.1/SHA256SUMS.txt) |
+| Веб-установщик · SoundCore-WebSetup.exe *(без изменений с 1.0.0)* | [3 из 66](https://www.virustotal.com/gui/file/56e0147dcc0f7f08a3dd210bf4438f481770521020db1842456f535116fde2ee) · 13 декабря 2026 |
 
 > [!WARNING]
 > Веб-установщик отметили CrowdStrike Falcon, SecureAge и SentinelOne (Static ML). Причина не подтверждена. Пока рекомендуем **полный установщик**. Оба EXE без подписи Windows Authenticode. Не отключайте защиту компьютера.
@@ -60,10 +66,10 @@
 Открой PowerShell в папке загрузок и выполни команду
 
 ~~~powershell
-Get-FileHash .\SoundCore-Setup-1.0.0.exe -Algorithm SHA256
+Get-FileHash .\SoundCore-Setup-1.0.1.exe -Algorithm SHA256
 ~~~
 
-Сравни результат с первой строкой [SHA256SUMS.txt](https://github.com/specterceo/SoundCore/releases/download/v1.0.0/SHA256SUMS.txt). Если значения отличаются, не запускай файл. Совпадение подтверждает целостность скачанного пакета.
+Сравни результат с первой строкой [SHA256SUMS.txt](https://github.com/specterceo/SoundCore/releases/download/v1.0.1/SHA256SUMS.txt). Если значения отличаются, не запускай файл. Совпадение подтверждает целостность скачанного пакета.
 
 </details>
 
